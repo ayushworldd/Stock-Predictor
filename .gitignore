@@ -1,0 +1,73 @@
+# 🔒 Python Cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔒 Virtual Environment
+
+venv/
+env/
+ENV/
+.venv/
+
+# 🔒 System Files
+
+.DS_Store
+Thumbs.db
+
+# 🔒 IDE / Editor
+
+.vscode/
+.idea/
+
+# 🔒 Logs
+
+*.log
+
+# 🔒 Environment Variables
+
+.env
+
+# 🔒 Jupyter
+
+.ipynb_checkpoints/
+
+# 🔒 Streamlit
+
+.streamlit/
+
+# 🔒 Build / Distribution
+
+build/
+dist/
+*.egg-info/
+
+# 🔒 Temporary Files
+
+*.tmp
+*.bak
+
+# 🔒 Mac Specific
+
+*.DS_Store
+
+# 🔒 Python version
+
+.python-version
+
+# 🔒 SQLite DB (if used)
+
+*.db
+
+# 🔒 TensorFlow / Models
+
+*.h5
+*.keras
+checkpoints/
+
+# 🔒 Data files (optional)
+
+data/
+datasets/
